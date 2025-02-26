@@ -12,14 +12,16 @@ KuramaCart is a modern e-commerce application built with Blazor and .NET 9.0. It
 - [Technical Documentation](Technical-Documentation)
 - [Development Guidelines](Development-Guidelines)
 - [Roadmap](Roadmap)
-- [Contributing](Contributing)
-- [Security](Security)
+- [Contributing](https://github.com/aakku106/KuramaCart/blob/main/CONTRIBUTING.md)
+- [Security](https://github.com/aakku106/KuramaCart/blob/main/SECURITY.md)
 
 ## Quick Links
 
 - [GitHub Repository](https://github.com/aakku106/KuramaCart)
 - [Issue Tracker](https://github.com/aakku106/KuramaCart/issues)
 - [Release Notes](https://github.com/aakku106/KuramaCart/releases)
+- [Code of Conduct](https://github.com/aakku106/KuramaCart/blob/main/CODE_OF_CONDUCT.md)
+- [License](https://github.com/aakku106/KuramaCart/blob/main/LICENSE.md)
 
 ## Project Status
 
